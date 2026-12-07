@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="26KATA" info="Nyilatkozat és bevallás kisadózó vállalkozók részére a 2026. évre" mainDocumentId="26KATA" major="1" minor="0" mukodesiMod="NORMAL" name="26KATA" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Nyilatkozat és bevallás kisadózó vállalkozók részére a 2026. évre" webName="26KATA" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="26KATA" info="Nyilatkozat és bevallás kisadózó vállalkozók részére a 2026. évre" mainDocumentId="26KATA" major="2" minor="0" mukodesiMod="NORMAL" name="26KATA" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Nyilatkozat és bevallás kisadózó vállalkozók részére a 2026. évre" webName="26KATA" webOnell="false">
     <Form id="26KATA" name="26KATA" webDefaultLength="4" webInfo="Nyilatkozat és bevallás kisadózó vállalkozók részére a 2026. évre" webName="26KATA">
         <Assistant icon="EGYENI_VALLALKOZO" id="120179" name="Egyéni vállalkozóként töltöm ki a nyomtatványt" pos="1">
             <FieldGroupId>120074</FieldGroupId>
@@ -277,207 +277,220 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>18614</CalcId>
-            <Msg>[ONELL] Csak önellenőrzés esetén tölthető ki! (Hibakód=&lt;1051147/M400&gt;)</Msg>
+            <Msg>[ONELL] Csak önellenőrzés esetén tölthető ki! (Hibakód=&lt;1118541/M400&gt;)</Msg>
         </Message>
-        <Message id="2" msgLevel="error">
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>18641</CalcId>
+            <CalcId>18249</CalcId>
+            <CalcId>18329</CalcId>
+            <Msg>Nyilatkozat benyújtása, vagy a korábban benyújtott Nyilatkozat helyesbítése esetén nem keletkezhet 40%-os adófizetési kötelezettség.  (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>18642</CalcId>
+            <CalcId>15944</CalcId>
+            <Msg>A Kisadózó vállalkozóra vonatkozó bevételi értékhatár összege, és a további kapcsolódó adatok kitöltése csak akkor szükséges, ha 40 százalékos mértékű adókötelezettséget vall, vagy önellenőrzést végez. (Hibakód=&lt;M100&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>18643</CalcId>
+            <Msg>[Nyomtatvány] [ADO] Az önellenőrzésében megadott tételesadó-fizetési kötelezettséggel érintett hónapok száma és a kisadózó vállalkozó által elért bevétel alapján nincs százalékos mértékű adókötelezettsége. (Hibakód=&lt;1118540/M116&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>18175</CalcId>
+            <Msg>[Nyomtatvány] [ONELL] Csak önellenőrzés esetén tölthető ki! (Hibakód=&lt;1118541/M400&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>18644</CalcId>
+            <CalcId>18173</CalcId>
+            <CalcId>18587</CalcId>
+            <CalcId>18588</CalcId>
+            <CalcId>18589</CalcId>
+            <CalcId>18591</CalcId>
+            <CalcId>18590</CalcId>
+            <CalcId>18592</CalcId>
+            <Msg>Az Önellenőrzés a jelenlegi adatokkal nem tölthető ki.  (Hibakód=&lt;M417&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
             <CalcId>18118</CalcId>
             <Msg>A bevallás jellege mező értéke O (önellenőrzés), akkor az önellenőrzési mezőcsoport kitöltése kötelező. (Hibakód=&lt;o008&gt;)</Msg>
         </Message>
-        <Message id="3" msgLevel="error">
+        <Message id="8" msgLevel="error">
             <CalcId>15946</CalcId>
             <Msg>[Nyomtatvány] Önellenőrizni csak bevallást lehet, nyilatkozatot nem. (Hibakód=&lt;1051148/M032&gt;)</Msg>
         </Message>
-        <Message id="4" msgLevel="error">
-            <CalcId>18175</CalcId>
-            <Msg>[Nyomtatvány] [ONELL] Csak önellenőrzés esetén tölthető ki! (Hibakód=&lt;1051147/M400&gt;)</Msg>
-        </Message>
-        <Message id="5" msgLevel="error">
+        <Message id="9" msgLevel="error">
             <CalcId>18164</CalcId>
             <Msg>[Nyomtatvány] [ONELL] Ha az 01. sor b) rovatába beírt összeg negatív előjelű, akkor az önellenőrzési pótlék (02. sor) nem tölthető ki, vagy nulla lehet. Ha a kötelezettség változása (01. sor b) rovat) pozitív összegű, akkor az önellenőrzési pótlék összegét ki kell tölteni. (Hibakód=&lt;1051149/M413&gt;)</Msg>
         </Message>
-        <Message id="6" msgLevel="error">
+        <Message id="10" msgLevel="error">
             <CalcId>18640</CalcId>
             <CalcId>18172</CalcId>
             <Msg>[ONELL] Ha ismételt önellenőrzést jelölt, akkor az ADO menüpontot ki kell tölteni. (Hibakód=&lt;M414&gt;)</Msg>
         </Message>
-        <Message id="7" msgLevel="error">
+        <Message id="11" msgLevel="error">
             <CalcId>18311</CalcId>
-            <Msg>[Nyomtatvány] [ONELL] Ha bevallását önellenőrzésként nyújtja be, akkor az Önellenőrzési mellékletet kötelező kitölteni. (Hibakód=&lt;1050927/M045&gt;)</Msg>
+            <Msg>Önellenőrzés esetén az erre vonakozó részt is kötelező kitölteni!  (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
-        <Message id="8" msgLevel="error">
+        <Message id="12" msgLevel="error">
             <CalcId>18119</CalcId>
             <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés) vagy üres lehet.  (Hibakód=&lt;1051041/o009&gt;)</Msg>
         </Message>
-        <Message id="9" msgLevel="error">
+        <Message id="13" msgLevel="error">
             <CalcId>18617</CalcId>
             <Msg>[Nyomtatvány] Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;1051113/z019&gt;)</Msg>
         </Message>
-        <Message id="10" msgLevel="error">
+        <Message id="14" msgLevel="error">
             <CalcId>18618</CalcId>
             <Msg>[Nyomtatvány] A bevallás jellege mező értéke O (önellenőrzés), H (helyesbítés), I (ismételt önellenőrzés), vagy üres lehet. (Hibakód=&lt;1051098/o001&gt;)</Msg>
         </Message>
-        <Message id="11" msgLevel="error">
+        <Message id="15" msgLevel="error">
             <CalcId>18619</CalcId>
             <Msg>[Nyomtatvány] Amennyiben a bevallás jellege mező értéke O (önellenőrzés) vagy I (ismételt önellenőrzés), akkor az önellenőrzési melléklet kitöltése kötelező. (Hibakód=&lt;1051072/o007&gt;)</Msg>
         </Message>
-        <Message id="12" msgLevel="error">
+        <Message id="16" msgLevel="error">
             <CalcId>18620</CalcId>
             <Msg>[Nyomtatvány] A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;1050923/z020&gt;)</Msg>
         </Message>
-        <Message id="13" msgLevel="error">
+        <Message id="17" msgLevel="error">
             <CalcId>18621</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;1051114/z021&gt;)</Msg>
         </Message>
-        <Message id="14" msgLevel="error">
+        <Message id="18" msgLevel="error">
             <CalcId>18622</CalcId>
             <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;1050924/z022&gt;)</Msg>
         </Message>
-        <Message id="15" msgLevel="error">
+        <Message id="19" msgLevel="error">
             <CalcId>18626</CalcId>
             <Msg>Meghatalmazás, képviselet mezőcsoportban az eseti meghatalmazás csatolás, az állandó meghatalmazott, a pénzügyi képviselő és a törvényes képviselő jelölése mezők közül egyszerre csak egy lehet kitöltve. (Hibakód=&lt;h002&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="error">
+        <Message id="20" msgLevel="error">
             <CalcId>18627</CalcId>
             <Msg>Meghatalmazás, képviselet mezőcsoportban csak a Kiemelt Adó- és Vámigazgatóság (51-es igazgatósági kód) illetékességéhez tartozó adózók jelölhetik, hogy pénzügyi képviselővel rendelkeznek. (Hibakód=&lt;h007&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="error">
+        <Message id="21" msgLevel="error">
             <CalcId>18631</CalcId>
             <Msg>Ha a bevallás típusa F (felszámolás), V (végelszámolás) vagy D (kényszertörlési eljárás), akkor a bevallás fajtáját is ki kell tölteni. (Hibakód=&lt;x013&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="error">
+        <Message id="22" msgLevel="error">
             <CalcId>18630</CalcId>
             <Msg>Ha a bevallás típusa nem F (felszámolás), nem V (végelszámolás), nem D (kényszertörlési eljárás) vagy üres, akkor a bevallás fajtája nem lehet kitöltött. (Hibakód=&lt;x014&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="error">
+        <Message id="23" msgLevel="error">
             <CalcId>18633</CalcId>
             <Msg>[Nyomtatvány] Egyéni vállalkozó adózónál a bevallás típusa mező értéke csak A (átalakulás), E (egyéni vállalkozói megszűnés), H (feltételek hiánya az adóalanyiság alatt), S (egyéni vállalkozói, ügyvédi, szabadalmi ügyvivői, közjegyzői tevékenység szüneteltetése), vagy üres lehet és a bevallás fajtája mező nem lehet kitöltött. (Hibakód=&lt;1051136/x025&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="error">
+        <Message id="24" msgLevel="error">
             <CalcId>18632</CalcId>
             <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a bevallás típusa mező értéke csak M, A, F, H, V, B, D, Z vagy üres lehet, a bevallás fajtája mező értéke 1, 2, 3, 4 vagy üres lehet. (Hibakód=&lt;x026&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="error">
+        <Message id="25" msgLevel="error">
             <CalcId>18629</CalcId>
             <Msg>[Nyomtatvány] Ha a Bevallás fajtája mező kitöltött, akkor a Bevallás típusa mezőnek is kitöltöttnek kell lenni. (Hibakód=&lt;1051104/x040&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="error">
+        <Message id="26" msgLevel="error">
             <CalcId>18634</CalcId>
             <Msg>[Nyomtatvány] Ha csak az adózóazonosító jel van kitöltve, akkor a bevallás típusa és fajtája kódkocka nem tölthető ki.  (Hibakód=&lt;1051168/x043&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="error">
+        <Message id="27" msgLevel="error">
             <CalcId>18628</CalcId>
             <Msg>[Nyomtatvány] Ha a bevallás típusa kódkockában D (kényszertörlési eljárás) jelzés szerepel, akkor a bevallás fajtája mező értéke csak 1, vagy 2 lehet. (Hibakód=&lt;1050951/x044&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="error">
+        <Message id="28" msgLevel="error">
             <CalcId>18637</CalcId>
             <Msg>Ha a meghatalmazott, képviselő neve mező kitöltött, akkor az adóazonosító szám mező kitöltése is kötelező, és ha az adóazonosító szám mező kitöltött akkor a meghatalmazott, képviselő neve mező kitöltése is kötelező.  A meghatalmazott, képviselő azonosító száma kitöltése esetén 10 vagy 11 karakter hosszú lehet, és nem lehet azonos az adózó adóazonosító jelével vagy adószámával. (Hibakód=&lt;h010&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="error">
+        <Message id="29" msgLevel="error">
             <CalcId>18638</CalcId>
             <Msg>Ha az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kitöltött, akkor a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltése is kötelező. Fordítva is igaz, ha a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltöttek, akkor az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kötelezően kitöltendő.  (Hibakód=&lt;h011&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="warning">
+        <Message id="30" msgLevel="warning">
             <CalcId>18625</CalcId>
             <Msg>Meghatalmazás, képviselet mezőcsoportban jelölték, hogy állandó meghatalmazottként nyújtották be a nyomtatványt. A beérkezett bizonylatok esetében az állandó meghatalmazás tényét, érvényességét a NAV vizsgálja a már bejelentett adatok alapján. (Hibakód=&lt;h008&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="error">
+        <Message id="31" msgLevel="error">
             <CalcId>100001</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="28" msgLevel="warning">
-            <CalcId>18249</CalcId>
-            <CalcId>18329</CalcId>
-            <Msg>Nem töltheti ki a Bevallás kisadózó vállalkozó 40 százalékos mértékű adójáról mezőcsoportot, ha a Nyilatkozat, bevallás kódja 1 (Nyilatkozat) és a Nyilatkozat, bevallás jellege üres vagy H (Helyesbítés).  (Hibakód=&lt;M021&gt;)</Msg>
-        </Message>
-        <Message id="29" msgLevel="warning">
-            <CalcId>15944</CalcId>
-            <Msg>[ADO] A lap csak akkor tölthető ki, ha 40 százalékos mértékű adókötelezettséget vall, vagy önellenőrzést végez. (Hibakód=&lt;1050928/M100(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="30" msgLevel="warning">
-            <CalcId>18162</CalcId>
-            <Msg>[ADO] Az önellenőrzésében megadott tételesadó-fizetési kötelezettséggel érintett hónapok száma és a kisadózó vállalkozó által elért bevétel alapján nincs százalékos mértékű adókötelezettsége. (Hibakód=&lt;1051003/M116(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="31" msgLevel="warning">
-            <CalcId>18173</CalcId>
-            <Msg>[ADO] Ha az ONELL lap 01. b)  rovata kisebb, mint nulla, és a kisadózó vállalkozó által elért bevétel nem haladja meg az értékhatárt, akkor a lap nem tölthető ki. (Hibakód=&lt;1051127/M417(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
         <Message id="32" msgLevel="warning">
-            <CalcId>18144</CalcId>
-            <Msg>[ONELL] Csak önellenőrzés esetén tölthető ki! (Hibakód=&lt;1051147/M400(Hibakód=&lt;m006&gt;)</Msg>
+            <CalcId>18162</CalcId>
+            <Msg>[ADO] Az önellenőrzésében megadott tételesadó-fizetési kötelezettséggel érintett hónapok száma és a kisadózó vállalkozó által elért bevétel alapján nincs százalékos mértékű adókötelezettsége. (Hibakód=&lt;1118540/M116(Hibakód=&lt;m006&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="error">
+        <Message id="33" msgLevel="warning">
+            <CalcId>18144</CalcId>
+            <Msg>[ONELL] Csak önellenőrzés esetén tölthető ki! (Hibakód=&lt;1118541/M400(Hibakód=&lt;m006&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
             <CalcId>18238</CalcId>
             <Msg>[Főlap] Jogi személy és egyéni cég (adószáma 1,2,3 számjeggyel kezdődik) esetén az Adózó adóazonosító jele rovat nem tölthető ki. (Hibakód=&lt;1051090/T001&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="error">
+        <Message id="35" msgLevel="error">
             <CalcId>15908</CalcId>
             <Msg>Az adózó adószámát kötelező kitölteni! (Hibakód=&lt;1050963/M001&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="error">
+        <Message id="36" msgLevel="error">
             <CalcId>1265</CalcId>
             <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1050969/a003&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="error">
+        <Message id="37" msgLevel="error">
             <CalcId>16020</CalcId>
             <Msg>A nyilatkozatot/bevallást csak egyéni vállalkozó nyújthatja be. (Hibakód=&lt;1051027/M061&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="error">
+        <Message id="38" msgLevel="error">
             <CalcId>1267</CalcId>
             <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1050934/b002&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="error">
+        <Message id="39" msgLevel="error">
             <CalcId>16015</CalcId>
             <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1051094/b006&gt;)</Msg>
         </Message>
-        <Message id="39" msgLevel="error">
+        <Message id="40" msgLevel="error">
             <CalcId>16018</CalcId>
             <Msg>Egyéni vállalkozó esetén az adószámot és az adóazonosító jelet is ki kell tölteni. (Hibakód=&lt;1051146/M059&gt;)</Msg>
         </Message>
-        <Message id="40" msgLevel="error">
+        <Message id="41" msgLevel="error">
             <CalcId>15910</CalcId>
-            <Msg>Kérjük javítsa a főlapon a Hibásnak minősített nyilatkozat/bevallás vonalkódját! (Hibakód=&lt;1050964/M003&gt;)</Msg>
+            <Msg>Kérjük javítsa a Hibásnak minősített nyilatkozat/bevallás vonalkódját! (Hibakód=&lt;1113459/M003&gt;)</Msg>
         </Message>
-        <Message id="41" msgLevel="warning">
+        <Message id="42" msgLevel="warning">
             <CalcId>1268</CalcId>
-            <Msg>A Hibásnak minősített nyilatkozat/bevallás vonalkódja rovatot csak akkor töltheti ki, ha a korábban beküldött Nyilatkozat/bevallás  javítására az állami adó- és vámhatóság felszólította. (Hibakód=&lt;1051121/M029&gt;)</Msg>
+            <Msg>A Hibásnak minősített nyilatkozat/bevallás vonalkódja rovatot csak akkor töltheti ki, ha a korábban beküldött Nyilatkozat/bevallás javítására az állami adó- és vámhatóság felszólította. (Hibakód=&lt;1113463/M029&gt;)</Msg>
         </Message>
-        <Message id="42" msgLevel="error">
+        <Message id="43" msgLevel="error">
             <CalcId>18121</CalcId>
             <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;1051133/q002&gt;)</Msg>
         </Message>
-        <Message id="43" msgLevel="error">
+        <Message id="44" msgLevel="error">
             <CalcId>15909</CalcId>
             <Msg>Az adózó adószáma és a jogelőd adószáma nem egyezhet meg! (Hibakód=&lt;1051118/M002&gt;)</Msg>
         </Message>
-        <Message id="44" msgLevel="error">
+        <Message id="45" msgLevel="error">
             <CalcId>1270</CalcId>
             <Msg>Az adózó nevét kötelező kitölteni! (Hibakód=&lt;1050925/M008&gt;)</Msg>
         </Message>
-        <Message id="45" msgLevel="error">
+        <Message id="46" msgLevel="error">
             <CalcId>18131</CalcId>
             <CalcId>1284</CalcId>
             <Msg>Az ügyintéző neve és telefonszáma csak együttesen tölthető ki. (Hibakód=&lt;1051060/M007&gt;)</Msg>
         </Message>
-        <Message id="46" msgLevel="warning">
+        <Message id="47" msgLevel="warning">
             <CalcId>1283</CalcId>
             <Msg>Kérjük, hogy az esetleges egyeztetések érdekében az ügyintéző nevét és telefonszámát szíveskedjen kitölteni. A rovatokban érvényes adatokat szerepeltessen! (Hibakód=&lt;1051119/M013&gt;)</Msg>
         </Message>
-        <Message id="47" msgLevel="error">
+        <Message id="48" msgLevel="error">
             <CalcId>1285</CalcId>
             <CalcId>1287</CalcId>
             <Msg>A bevallási időszak kezdő és záró dátumánál is fel kell tüntetni a hónapot és a napot. (Hibakód=&lt;1051061/M019&gt;)</Msg>
         </Message>
-        <Message id="48" msgLevel="warning">
+        <Message id="49" msgLevel="warning">
             <CalcId>1286</CalcId>
-            <Msg>[Főlap] A bevallási időszak kezdő dátuma a hónap első napja. Ha a vállalkozói tevékenységét év közben kezdte meg, akkor a bevallási időszak kezdő dátuma a tevékenység megkezdésének  napja.  (Hibakód=&lt;1050995/M023&gt;)</Msg>
+            <Msg>[Főlap] A bevallási időszak kezdő dátuma a hónap első napja. Ha a vállalkozói tevékenységét év közben kezdte meg, akkor a bevallási időszak kezdő dátuma a tevékenység megkezdésének napja.  (Hibakód=&lt;1113462/M023&gt;)</Msg>
         </Message>
-        <Message id="49" msgLevel="error">
+        <Message id="50" msgLevel="error">
             <CalcId>18112</CalcId>
             <Msg>A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;1051073/n018&gt;)</Msg>
         </Message>
-        <Message id="50" msgLevel="error">
+        <Message id="51" msgLevel="error">
             <CalcId>18598</CalcId>
             <CalcId>18597</CalcId>
             <CalcId>18594</CalcId>
@@ -491,24 +504,15 @@
             <CalcId>18192</CalcId>
             <CalcId>18368</CalcId>
             <CalcId>18369</CalcId>
-            <Msg>"[ONELL] 01. a) és a 01. b) rovatok csak önellenőrzés (ismételt önellenőrzés) esetén tölthetőek ki!  Ha 01. a) kitöltött, akkor - ugyanolyan előjellel - 01. b) is kitöltött és 01. b) egyenlő a 01. a) 40 százalékával. (01b=01a*0,4)" (Hibakód=&lt;1051084/M086&gt;)</Msg>
-        </Message>
-        <Message id="51" msgLevel="error">
-            <CalcId>18587</CalcId>
-            <CalcId>18588</CalcId>
-            <CalcId>18589</CalcId>
-            <CalcId>18591</CalcId>
-            <CalcId>18590</CalcId>
-            <CalcId>18592</CalcId>
-            <Msg>[ADO] Ha az ONELL lap 01. b)  rovata kisebb, mint nulla, és a kisadózó vállalkozó által elért bevétel nem haladja meg az értékhatárt, akkor a lap nem tölthető ki. (Hibakód=&lt;1051127/M417&gt;)</Msg>
+            <Msg>Önellenőrzés esetén a százalékos adó alapjának, és a fizetendő adó összegének változását is fel kell tüntetni.  (Hibakód=&lt;M086&gt;)</Msg>
         </Message>
         <Message id="52" msgLevel="error">
             <CalcId>18365</CalcId>
-            <Msg>[AZONOSÍTÓ ADATOK] A tételesadó-fizetési kötelezettséggel érintett hónapok száma nem lehet több, mint a bevallási időszak hónapjainak száma. (Hibakód=&lt;M083&gt;)</Msg>
+            <Msg>A tételesadó-fizetési kötelezettséggel érintett hónapok száma nem lehet több, mint a bevallási időszak hónapjainak száma. (Hibakód=&lt;M083&gt;)</Msg>
         </Message>
         <Message id="53" msgLevel="error">
             <CalcId>18604</CalcId>
-            <Msg>[AZONOSÍTÓ ADATOK] Kérjük töltse ki a tételesadó-fizetési kötelezettséggel érintett hónapok száma rovatot. (Hibakód=&lt;M082&gt;)</Msg>
+            <Msg>Kérjük, töltse ki a tételesadó-fizetési kötelezettséggel érintett hónapok száma rovatot. (Hibakód=&lt;M082&gt;)</Msg>
         </Message>
         <Message id="54" msgLevel="error">
             <CalcId>15940</CalcId>
@@ -520,7 +524,7 @@
         </Message>
         <Message id="56" msgLevel="warning">
             <CalcId>15943</CalcId>
-            <Msg>Ha a Nyilatkozat, bevallás típusa kódkocka  E (Egyéni vállalkozói tevékenység megszüntetése), akkor a bevallási időszak záró napja az egyéni vállalkozói jogállás megszűnésének napja. (Hibakód=&lt;1050997/M038&gt;)</Msg>
+            <Msg>Egyéni vállalkozói tevékenység megszüntetése esetén a bevallási időszak záró napja az egyéni vállalkozói jogállás megszűnésének napja. (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
         <Message id="57" msgLevel="warning">
             <CalcId>16023</CalcId>
@@ -528,33 +532,33 @@
         </Message>
         <Message id="58" msgLevel="error">
             <CalcId>1318</CalcId>
-            <Msg>Ha a Nyilatkozat, bevallás kódja 1 (Nyilatkozat) és a Nyilatkozat, bevallás jellege üres vagy H (Helyesbítés), akkor a kisadózó vállalkozó által elért bevételt kötelező feltüntetni. (Hibakód=&lt;1050926/M030&gt;)</Msg>
+            <Msg>A kisadózó vállalkozó által elért bevétel összegét kötelező feltüntetni. (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
         <Message id="59" msgLevel="error">
             <CalcId>18602</CalcId>
             <CalcId>18603</CalcId>
-            <Msg>Ha a Nyilatkozat, bevallás kódja  2 (Nyilatkozat és bevallás) és a  Nyilatkozat, bevallás jellege üres vagy H (Helyesbítés), akkor a kisadózó vállalkozó által elért bevételt, valamint a Bevallás a  Kisadózó vállalkozó 40 százalékos mértékű adójáról mezőcsoportot kötelező kitölteni. (Hibakód=&lt;M031&gt;)</Msg>
+            <Msg>Bevallás benyújtása, vagy a korábban benyújtott bevallás helyesbítése esetén a kisadózó vállalkozó által elért bevétel összegétt, valamint a 40 százalékos mértékű adó összegét kötelező kitölteni. (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
         <Message id="60" msgLevel="error">
             <CalcId>18605</CalcId>
-            <Msg>[AZONOSÍTÓ ADATOK] Kérjük töltse ki az elért bevétel rovatot.  (Hibakód=&lt;M084&gt;)</Msg>
+            <Msg>Kérjük, töltse ki az elért bevétel rovatot.  (Hibakód=&lt;M084&gt;)</Msg>
         </Message>
         <Message id="61" msgLevel="warning">
             <CalcId>16022</CalcId>
             <Msg>Kérjük, ellenőrizze, hogy a Nyilatkozatot/bevallást ezer forintban töltötte-e ki! (Hibakód=&lt;1051083/M070&gt;)</Msg>
         </Message>
-        <Message id="62" msgLevel="error">
-            <CalcId>18364</CalcId>
-            <Msg>[ADO] Ha a kisadózó vállalkozó által elért bevétel nagyobb, mint a tételesadó-fizetési kötelezettséggel érintett hónapok száma és 1,5 millió forintnak a szorzata és a segédkódkocka nem jelölt, akkor a 01-es sor értéke megegyezik a tételesadó-fizetési kötelezettséggel érintett hónapok száma és 1,5 millió forintnak a szorzatával. (Hibakód=&lt;1051123/M104&gt;)</Msg>
+        <Message id="62" msgLevel="fatalerror">
+            <CalcId>18325</CalcId>
+            <Msg>[ADO] Az önellenőrzésében megadott tételesadó-fizetési kötelezettséggel érintett hónapok száma és a kisadózó vállalkozó által elért bevétel alapján nincs százalékos mértékű adókötelezettsége. (Hibakód=&lt;1118540/M116&gt;)</Msg>
         </Message>
         <Message id="63" msgLevel="error">
-            <CalcId>18325</CalcId>
-            <Msg>[ADO] Az önellenőrzésében megadott tételesadó-fizetési kötelezettséggel érintett hónapok száma és a kisadózó vállalkozó által elért bevétel alapján nincs százalékos mértékű adókötelezettsége. (Hibakód=&lt;1051003/M116&gt;)</Msg>
+            <CalcId>18364</CalcId>
+            <Msg>Alapesetben a Kisadózó vállalkozóra vonatkozó bevételi értékhatár összege megegyezik a tételesadó-fizetési kötelezettséggel érintett hónapok száma és 1,5 millió forintnak a szorzatával. (Hibakód=&lt;M104&gt;)</Msg>
         </Message>
         <Message id="64" msgLevel="error">
             <CalcId>16109</CalcId>
             <CalcId>18186</CalcId>
-            <Msg>[ADO] 40 százalékos mértékű adókötelezettség esetén a 01. és 02. sorokat együttesen kell kitölteni. (Hibakód=&lt;1051086/M115&gt;)</Msg>
+            <Msg>A Kisadózó vállalkozóra vonatkozó bevételi értékhatár, valamint a Kisadózó vállalkozó által elért bevétel összegét együttesen kell kitölteni. (Hibakód=&lt;M115&gt;)</Msg>
         </Message>
         <Message id="65" msgLevel="error">
             <CalcId>18187</CalcId>
@@ -568,7 +572,7 @@
         <Message id="67" msgLevel="error">
             <CalcId>18189</CalcId>
             <CalcId>18190</CalcId>
-            <Msg>Az ADO mezőcsoport 01. és a 02. sorát csak együttesen lehet kitölteni. (Hibakód=&lt;M052&gt;)</Msg>
+            <Msg>A Kisadózó vállalkozóra vonatkozó bevételi értékhatár, és a Kisadózó vállalkozó által elért bevétel összegét kötelező kitölteni.  (Hibakód=&lt;1113469/M052&gt;)</Msg>
         </Message>
         <Message id="68" msgLevel="error">
             <CalcId>18202</CalcId>
@@ -577,7 +581,7 @@
         <Message id="69" msgLevel="warning">
             <CalcId>18367</CalcId>
             <CalcId>18366</CalcId>
-            <Msg>[ADO] Ha 40 százalékos mértékű adófizetési kötelezettsége keletkezett, akkor a 01. és a 02. sorokat ki kell tölteni. A 02. sor értéke megegyezik a kisadózó vállalkozó által elért bevétellel és nagyobb, mint a 01. sor adata. (Hibakód=&lt;1051124/M112&gt;)</Msg>
+            <Msg>Ha 40 százalékos mértékű adófizetési kötelezettsége keletkezett, akkor a Kisadózó vállalkozóra vonatkozó bevételi értékhatár, és a Kisadózó vállalkozó által elért bevétel összegét ki kell tölteni.  (Hibakód=&lt;M112&gt;)</Msg>
         </Message>
         <Message id="70" msgLevel="error">
             <CalcId>18514</CalcId>
@@ -593,11 +597,11 @@
         </Message>
         <Message id="73" msgLevel="warning">
             <CalcId>18180</CalcId>
-            <Msg>ADO] A kisadózó vállalkozó által elért bevételnek meg kell egyeznie a nyilatkozat szerint elért bevétel összegével. Ezt az összeget nem csökkenti az önellenőrzési melléklet 01. a) rovatában kimutatott adókötelezettség változása.  (Hibakód=&lt;M101&gt;)</Msg>
+            <Msg>A kisadózó vállalkozó által elért bevételnek meg kell egyeznie a nyilatkozat szerint elért bevétel összegével. (Hibakód=&lt;M101&gt;)</Msg>
         </Message>
         <Message id="74" msgLevel="warning">
             <CalcId>18358</CalcId>
-            <Msg>[ADO]  A mezőcsoport csak akkor tölthető ki, ha Önnek 40 százalékos mértékű adófizetési kötelezettsége keletkezett.  Ekkor a 01. sor kitöltött és a kisadózó vállalkozó által elért bevétel megegyezik a 02. sorban szereplő összeggel. (Hibakód=&lt;M102&gt;)</Msg>
+            <Msg>A Kisadózó vállalkozóra vonatkozó bevételi értékhatár összege, és a további kapcsolódó adatok kitöltése csak akkor szükséges, ha 40 százalékos mértékű adókötelezettséget vall.  (Hibakód=&lt;M102&gt;)</Msg>
         </Message>
         <Message id="75" msgLevel="warning">
             <CalcId>18370</CalcId>
@@ -618,7 +622,7 @@
         </Message>
         <Message id="79" msgLevel="error">
             <CalcId>18163</CalcId>
-            <Msg>[ADO] A lap nem tölthető ki, ha a tételesadó-fizetési kötelezettséggel érintett hónapok száma, a kisadózó vállalkozó által elért bevétel és az ONELL lap 01. sor b) rovat alapján nincs 40 százalékos mértékű adókötelezettsége.         (Hibakód=&lt;1051085/M114&gt;)</Msg>
+            <Msg>A megadott adatok alapján a kötelezettség változásának összege csak negatív lehet, vagyis nincs 40 százalékos mértékű adókötelezettsége. (Hibakód=&lt;M114&gt;)</Msg>
         </Message>
         <Message id="80" msgLevel="error">
             <CalcId>18606</CalcId>
@@ -679,7 +683,7 @@
         </Message>
         <Message id="94" msgLevel="error">
             <CalcId>18593</CalcId>
-            <Msg>[Főlap] A Nyilatkozat, bevallás kódja rovatot kötelező kitölteni! Kérjük, hogy a Szerviz Beállítások menüben engedélyezze, hogy a program kezelje a számított mezőket! (Hibakód=&lt;1051143/M022&gt;)</Msg>
+            <Msg>Kérjük engedélyezze, hogy a program kezelje a számított mezőket! (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
         <Message id="95" msgLevel="error">
             <CalcId>18612</CalcId>
